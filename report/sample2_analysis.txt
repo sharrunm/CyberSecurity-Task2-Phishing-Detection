@@ -1,0 +1,31 @@
+PHISHING EMAIL ANALYSIS
+
+Sample Name: Voice Message
+
+Subject:
+target.example.com :- (Voice Message-Access for Clients.Pass-Key-Exception)
+
+Sender:
+noreply@target.example.com
+
+Indicators Found:
+
+1. SPF Authentication Failed
+2. DKIM Missing
+3. DMARC Failed
+4. Unexpected Voice Message
+5. Encourages downloading attachment
+6. Social Engineering
+7. Suspicious sender validation
+
+Header Findings:
+
+SPF: FAIL
+DKIM: NONE
+DMARC: FAIL
+
+Risk Classification:
+PHISHING
+
+Conclusion:
+This email attempts to trick the user into opening a malicious attachment by pretending to be a voicemail notification. Multiple email authentication checks failed, indicating a spoofed or malicious email.

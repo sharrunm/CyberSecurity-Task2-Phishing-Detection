@@ -1,0 +1,80 @@
+PHISHING EMAIL DETECTION & AWARENESS REPORT
+
+1. INTRODUCTION
+
+Phishing is a cyber attack where attackers send fake emails to trick users into clicking malicious links, downloading malware, or revealing sensitive information.
+
+2. OBJECTIVE
+
+To analyze phishing email samples, identify phishing indicators, classify risks, and create awareness guidelines.
+
+3. TOOLS USED
+
+- Kali Linux
+- GitHub Phishing Email Samples
+- Email Header Analysis
+- Manual Inspection
+
+4. SAMPLE 1 ANALYSIS
+
+Email Type:
+New Fax Message
+
+Sender:
+attack@attacker.example.com
+
+Indicators:
+- Fake sender address
+- Suspicious URL
+- Fake fax notification
+- Social engineering
+- Brand impersonation
+
+Risk:
+PHISHING
+
+5. SAMPLE 2 ANALYSIS
+
+Email Type:
+Voice Message
+
+Sender:
+noreply@target.example.com
+
+Indicators:
+- SPF Fail
+- DKIM Missing
+- DMARC Fail
+- Unexpected voicemail notification
+- Attachment download request
+
+Risk:
+PHISHING
+
+6. RISK CLASSIFICATION
+
+Sample 1:
+PHISHING
+
+Sample 2:
+PHISHING
+
+7. PREVENTION GUIDELINES
+
+DO:
+
+- Verify sender email addresses
+- Hover over links before clicking
+- Enable Multi-Factor Authentication
+- Report suspicious emails
+
+DON'T:
+
+- Click unknown links
+- Download unexpected attachments
+- Share passwords or OTPs
+- Trust urgent requests without verification
+
+8. CONCLUSION
+
+Both analyzed emails contain multiple phishing indicators including spoofed sender information, social engineering techniques, suspicious links, and authentication failures. Users should remain cautious and verify email authenticity before taking any action.

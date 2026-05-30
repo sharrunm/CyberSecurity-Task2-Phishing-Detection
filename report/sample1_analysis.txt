@@ -1,0 +1,27 @@
+PHISHING EMAIL ANALYSIS
+
+Sample Name: New Fax Message
+
+Subject:
+Monday, March 7 2022
+
+Sender:
+attack@attacker.example.com
+
+Indicators Found:
+
+1. Suspicious sender address
+2. Fake fax notification
+3. Suspicious link
+4. Social engineering
+5. Brand impersonation
+6. Undisclosed recipients
+
+Malicious Link:
+https://attacker.example.com/
+
+Risk Classification:
+PHISHING
+
+Conclusion:
+This email attempts to trick users into clicking a malicious link by pretending to be a fax notification from a trusted service.
